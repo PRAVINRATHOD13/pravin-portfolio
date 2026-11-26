@@ -98,12 +98,12 @@ function Hero() {
               </a>
 
               <a
-                href="/Pravin_Rathod_Resume.pdf"
-                download="Pravin_resume_2026.pdf"
+                href="/resume_2026.pdf"
+                download="resume_2026.pdf"
                 className="btn btn-outline-primary btn-lg"
               >
                 Download CV
-                <i className="bi bi-download ms-2"><href/></i>
+                <i className="bi bi-download ms-2"></i>
               </a>
 
             </div>
