@@ -1,0 +1,148 @@
+
+/* =================================
+   PRAVIN PORTFOLIO - PREMIUM NAVBAR
+   YELLOW + BLACK THEME
+================================= */
+
+.custom-navbar {
+  background: rgba(0, 0, 0, 0.96) !important;
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border-bottom: 1px solid rgba(255, 204, 0, 0.3);
+
+  padding: 17px 0;
+
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.7);
+
+  transition: 0.3s ease;
+}
+
+/* LOGO */
+
+.custom-navbar .navbar-brand {
+  color: #ffffff !important;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.custom-navbar .navbar-brand span {
+  color: #ffcc00 !important;
+  text-shadow: 0 0 15px rgba(255, 204, 0, 0.7);
+}
+
+/* MENU */
+
+.custom-navbar .nav-link {
+  color: #aaaaaa !important;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 14px !important;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #ffcc00 !important;
+}
+
+/* YELLOW UNDERLINE */
+
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+
+  width: 0;
+  height: 2px;
+
+  bottom: 3px;
+  left: 50%;
+
+  background: #ffcc00;
+
+  box-shadow: 0 0 10px #ffcc00;
+
+  transition: 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+  width: 65%;
+}
+
+/* HIRE BUTTON */
+
+.navbar-hire-btn {
+  text-decoration: none;
+  color: #111111 !important;
+
+  background: #ffcc00;
+
+  padding: 11px 23px;
+  border-radius: 4px;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  border: 1px solid #ffcc00;
+
+  transition: 0.3s ease;
+}
+
+.navbar-hire-btn:hover {
+  background: transparent;
+  color: #ffcc00 !important;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 0 12px rgba(255, 204, 0, 0.4),
+    0 0 25px rgba(255, 204, 0, 0.2);
+}
+
+/* TOGGLER */
+
+.custom-navbar .navbar-toggler {
+  border: 1px solid #ffcc00;
+}
+
+.custom-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(255, 204, 0, 0.2);
+}
+
+.custom-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* MOBILE MENU */
+
+@media (max-width: 991px) {
+
+  .custom-navbar .navbar-collapse {
+    background: #111111;
+
+    padding: 20px;
+    margin-top: 15px;
+
+    border: 1px solid rgba(255, 204, 0, 0.3);
+    border-radius: 8px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  }
+
+  .custom-navbar .nav-link::after {
+    display: none;
+  }
+
+  .custom-navbar .nav-link {
+    padding: 12px !important;
+  }
+
+  .navbar-hire-btn {
+    display: inline-block;
+    margin-top: 12px;
+  }
+}

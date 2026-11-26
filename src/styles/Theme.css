@@ -1,0 +1,317 @@
+
+/* ==================================
+   PRAVIN PORTFOLIO - FINAL THEME
+   YELLOW + BLACK GAMING DESIGN
+================================== */
+
+:root {
+  --main-yellow: #ffcc00;
+  --main-black: #111111;
+  --card-black: #1b1b1b;
+  --white: #ffffff;
+  --gray: #aaaaaa;
+}
+
+/* GLOBAL */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--main-black) !important;
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+section {
+  position: relative;
+  color: var(--white);
+  overflow: hidden;
+}
+
+/* MOVING STRIPES */
+
+.hero-section,
+.about-section,
+.skills-section,
+.projects-section,
+.contact-section {
+  background-color: var(--main-black) !important;
+
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0px,
+    transparent 180px,
+    rgba(255, 204, 0, 0.12) 180px,
+    rgba(255, 204, 0, 0.12) 185px,
+    transparent 185px,
+    transparent 350px
+  ) !important;
+
+  background-size: 200% 200% !important;
+
+  animation: yellowLineMove 12s linear infinite;
+}
+
+@keyframes yellowLineMove {
+  0% {
+    background-position: 0% 0%;
+  }
+
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* MAIN SECTION BOXES */
+
+.about-card,
+.skills-card,
+.projects-card,
+.contact-card {
+  width: 95% !important;
+  max-width: 1250px !important;
+  min-height: 550px !important;
+
+  margin: 30px auto;
+  padding: 70px 55px !important;
+
+  background: var(--card-black) !important;
+
+  border: 2px solid rgba(255, 204, 0, 0.4) !important;
+
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.8);
+}
+
+/* NAVBAR */
+
+.custom-navbar {
+  background: rgba(17, 17, 17, 0.97) !important;
+  border-bottom: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+.navbar-brand span {
+  color: var(--main-yellow) !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: var(--main-yellow) !important;
+}
+
+.navbar-hire-btn {
+  background: var(--main-yellow) !important;
+  color: var(--main-black) !important;
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+}
+
+/* HERO */
+
+.hero-bg-glow {
+  background: radial-gradient(
+    circle,
+    rgba(255, 204, 0, 0.12),
+    transparent 70%
+  ) !important;
+}
+
+.hero-badge {
+  background: rgba(255, 204, 0, 0.08) !important;
+  border-color: rgba(255, 204, 0, 0.5) !important;
+  color: var(--main-yellow) !important;
+}
+
+.hero-intro {
+  color: var(--main-yellow) !important;
+}
+
+.hero-title span {
+  color: var(--main-yellow) !important;
+  text-shadow: 0 0 15px rgba(255, 204, 0, 0.4);
+}
+
+.hero-subtitle,
+.typing-text {
+  color: var(--main-yellow) !important;
+}
+
+.hero-btn {
+  background: var(--main-yellow) !important;
+  color: var(--main-black) !important;
+  border: 2px solid var(--main-yellow) !important;
+}
+
+.hero-btn:hover {
+  background: transparent !important;
+  color: var(--main-yellow) !important;
+}
+
+.profile-glow {
+  background: rgba(255, 204, 0, 0.2) !important;
+}
+
+.profile-ring {
+  border-color: var(--main-yellow) !important;
+  box-shadow: 0 0 25px rgba(255, 204, 0, 0.4) !important;
+}
+
+.social-links a {
+  border-color: var(--main-yellow) !important;
+  color: var(--main-yellow) !important;
+}
+
+.social-links a:hover {
+  background: var(--main-yellow) !important;
+  color: var(--main-black) !important;
+}
+
+/* SECTION HEADINGS */
+
+.about-content h2,
+.skills-content h2,
+.projects-content h2,
+.contact-content h2 {
+  color: var(--main-yellow) !important;
+  font-size: 38px !important;
+  font-weight: 800;
+}
+
+/* VERTICAL HEADINGS */
+
+.about-vertical-title,
+.projects-vertical-title,
+.contact-vertical-title,
+.vertical-skills {
+  color: var(--main-yellow) !important;
+  border-color: var(--main-yellow) !important;
+}
+
+/* ABOUT */
+
+.about-detail-box {
+  min-height: 110px;
+  padding: 25px !important;
+  background: var(--main-black);
+  border: 1px solid #333;
+}
+
+.about-detail-box:hover {
+  border-color: var(--main-yellow);
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.2);
+}
+
+/* SKILLS */
+
+.skill-item {
+  min-height: 125px !important;
+  padding: 20px !important;
+  background: var(--main-black);
+  border: 1px solid #333;
+  transition: 0.3s ease;
+}
+
+.skill-item:hover {
+  border-color: var(--main-yellow);
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.2);
+  transform: translateY(-7px);
+}
+
+/* PROJECTS */
+
+.project-card {
+  min-height: 300px;
+  padding: 35px !important;
+  background: var(--main-black) !important;
+  border: 1px solid rgba(255, 204, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: var(--main-yellow);
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.2);
+  transform: translateY(-7px);
+}
+
+/* CONTACT */
+
+.contact-item:hover {
+  border-color: var(--main-yellow);
+}
+
+#contact input,
+#contact textarea {
+  background: var(--main-black) !important;
+  color: var(--white) !important;
+  border: 1px solid #444 !important;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: var(--main-yellow) !important;
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.2);
+}
+
+/* COMMON BUTTONS */
+
+button:hover,
+a.btn:hover {
+  box-shadow: 0 0 18px rgba(255, 204, 0, 0.35);
+}
+
+/* FOOTER */
+
+footer {
+  background: #080808 !important;
+  color: var(--main-yellow) !important;
+  border-top: 1px solid rgba(255, 204, 0, 0.3);
+  padding: 25px !important;
+}
+
+/* TEXT SELECTION */
+
+::selection {
+  background: var(--main-yellow);
+  color: var(--main-black);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .about-card,
+  .skills-card,
+  .projects-card,
+  .contact-card {
+    width: 100% !important;
+    min-height: auto !important;
+    padding: 30px 15px !important;
+  }
+
+  .about-content h2,
+  .skills-content h2,
+  .projects-content h2,
+  .contact-content h2 {
+    font-size: 27px !important;
+  }
+
+  .about-section,
+  .skills-section,
+  .projects-section,
+  .contact-section {
+    padding: 70px 12px;
+  }
+
+}
+
+/* ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section,
+  .about-section,
+  .skills-section,
+  .projects-section,
+  .contact-section {
+    animation: none !important;
+  }
+}

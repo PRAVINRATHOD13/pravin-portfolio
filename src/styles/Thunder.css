@@ -1,0 +1,102 @@
+
+/* ==============================
+   PRAVIN PORTFOLIO - THUNDER
+   YELLOW ELECTRIC LIGHTNING
+============================== */
+
+.thunder-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.lightning {
+  position: absolute;
+  top: -10%;
+  width: 5px;
+  height: 110%;
+  opacity: 0;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #ffcc00,
+    #ffffff,
+    #ff9900,
+    transparent
+  );
+
+  filter:
+    drop-shadow(0 0 5px #ffcc00)
+    drop-shadow(0 0 15px #ff9900)
+    drop-shadow(0 0 30px #ffcc00);
+
+  clip-path: polygon(
+    50% 0,
+    100% 15%,
+    45% 35%,
+    90% 48%,
+    20% 75%,
+    60% 100%,
+    0 65%,
+    45% 42%,
+    0 25%
+  );
+
+  animation: lightningFlash 2.5s infinite;
+}
+
+.lightning-one {
+  left: 20%;
+  animation-delay: 0s;
+}
+
+.lightning-two {
+  left: 55%;
+  animation-delay: 0.8s;
+}
+
+.lightning-three {
+  left: 85%;
+  animation-delay: 1.5s;
+}
+
+@keyframes lightningFlash {
+  0%, 100% { opacity: 0; }
+  5% { opacity: 1; }
+  8% { opacity: 0.2; }
+  12% { opacity: 1; }
+  16% { opacity: 0; }
+  45% { opacity: 0; }
+  48% { opacity: 1; }
+  52% { opacity: 0; }
+}
+
+.thunder-glow {
+  position: absolute;
+  inset: 0;
+  animation: screenFlash 2.5s infinite;
+}
+
+@keyframes screenFlash {
+  0%, 100% {
+    background: transparent;
+  }
+
+  5%, 12% {
+    background: rgba(255, 204, 0, 0.08);
+  }
+
+  15% {
+    background: rgba(255, 153, 0, 0.06);
+  }
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+  .lightning {
+    width: 3px;
+  }
+}

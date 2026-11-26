@@ -1,0 +1,156 @@
+
+/* =====================================
+   PRAVIN PORTFOLIO - GLOBAL CSS
+   YELLOW + BLACK GAMING THEME
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* VARIABLES */
+
+:root {
+  --main-yellow: #ffcc00;
+  --main-black: #111111;
+  --card-black: #1b1b1b;
+  --text-white: #ffffff;
+  --text-muted: #aaaaaa;
+  --border: rgba(255, 204, 0, 0.2);
+}
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--main-black);
+  color: var(--text-white);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* SECTION SCROLL */
+
+section {
+  scroll-margin-top: 85px;
+}
+
+/* TEXT COLORS */
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+.text-primary {
+  color: var(--main-yellow) !important;
+}
+
+/* BUTTONS */
+
+.btn-primary {
+  background: var(--main-yellow) !important;
+  border: 1px solid var(--main-yellow) !important;
+  color: var(--main-black) !important;
+
+  border-radius: 4px;
+  padding: 12px 25px;
+  font-weight: 700;
+
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: transparent !important;
+  color: var(--main-yellow) !important;
+  transform: translateY(-4px);
+
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+}
+
+.btn-outline-primary {
+  border: 1px solid var(--main-yellow) !important;
+  color: var(--main-yellow) !important;
+
+  border-radius: 4px;
+  padding: 12px 25px;
+
+  transition: 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background: var(--main-yellow) !important;
+  color: var(--main-black) !important;
+}
+
+/* THUNDER BACKGROUND GLOW */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 20% 20%,
+      rgba(255, 204, 0, 0.09),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 80% 70%,
+      rgba(255, 136, 0, 0.07),
+      transparent 45%
+    );
+
+  animation: thunderGlow 5s ease-in-out infinite alternate;
+}
+
+@keyframes thunderGlow {
+  0% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.5;
+  }
+}
+
+/* FOOTER */
+
+footer {
+  background: #080808 !important;
+  color: var(--main-yellow) !important;
+  border-top: 1px solid var(--border);
+}
+
+/* TEXT SELECTION */
+
+::selection {
+  background: var(--main-yellow);
+  color: var(--main-black);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body::before {
+    animation: none;
+  }
+}
